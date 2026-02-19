@@ -1,0 +1,45 @@
+<style>
+        /* Apply border-box to everything */
+        * {
+            box-sizing: border-box;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #5e0606;
+            background-color: #ffffff;
+            .h1
+        }
+
+        .profile-card {
+            width: 300px;                  /* Fixed width */
+            padding: 20px;                 /* Padding inside the card */
+            border: 3px solid #333;        /* Border */
+            margin: 100px auto;             /* Margin + Center horizontally */
+            text-align: center;
+            background-color: rgba(236, 236, 236, 0.836);
+            border-radius: 20px;
+            box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+        }
+
+        .profile-card img {
+            width: 220px;
+            height: 250px;
+            border: 3px solid #420000;      
+            border-radius: 10%;
+            margin-bottom: 5px;
+            padding-top: 0px;
+        }
+    
+        .profile-card button {
+            padding: 10px 15px;
+            border: none;
+            background-color: #444444;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .profile-card button:hover {
+            background-color: #b30000;
+        }
+    </style>
